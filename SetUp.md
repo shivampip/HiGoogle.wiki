@@ -1,5 +1,3 @@
-Setup
------
 
 **Gradle dependency (recommended)** 
 
